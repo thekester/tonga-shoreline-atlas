@@ -28,7 +28,7 @@ The mapped bands describe reviewed sandy-beach extents. They are not CoastSat sh
 
 If you use the reviewed inventory, cite this repository and identify the version or commit used. The repository's citation metadata is in [`CITATION.cff`](CITATION.cff).
 
-OpenStreetMap data ? OpenStreetMap contributors. The OSM-derived content is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap's attribution and license page](https://www.openstreetmap.org/copyright).
+OpenStreetMap data (c) OpenStreetMap contributors. The OSM-derived content is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap's attribution and license page](https://www.openstreetmap.org/copyright).
 
 ## Review editor
 

@@ -4,7 +4,7 @@ title: "Tonga Shoreline Atlas"
 type: dataset
 authors:
   - family-names: Avenel
-    given-names: Th?ophile
+    given-names: "Th\u00e9ophile"
     orcid: "https://orcid.org/0009-0002-7905-2825"
 repository-code: "https://github.com/thekester/tonga-shoreline-atlas"
 keywords:
