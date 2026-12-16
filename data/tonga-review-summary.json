@@ -1,0 +1,17 @@
+{
+  "candidate_count": 94,
+  "polygon_count": 90,
+  "point_count": 4,
+  "islands": 18,
+  "generated_from": "Geofabrik Tonga OSM extract",
+  "osm_timestamp": "2026-12-16T08:21:06Z",
+  "reviewed_decisions": 318,
+  "accepted_bands": 304,
+  "rejected_sites": 14,
+  "unreviewed_osm_candidates": 0,
+  "manual_bands_added": 221,
+  "reviewed_at": "2026-12-16T09:42:59.854Z",
+  "manual_bands_with_island_label": 184,
+  "island_label_method": "Nearest named OSM island polygon within 1 km; farther bands remain unassigned.",
+  "review_scope_complete": true
+}

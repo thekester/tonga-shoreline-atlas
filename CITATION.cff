@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the reviewed Tonga beach-band inventory, please cite this repository and the commit or version used."
+title: "Tonga Shoreline Atlas"
+type: dataset
+authors:
+  - family-names: Avenel
+    given-names: Th?ophile
+    orcid: "https://orcid.org/0009-0002-7905-2825"
+repository-code: "https://github.com/thekester/tonga-shoreline-atlas"
+keywords:
+  - Tonga
+  - sandy beaches
+  - shoreline change
+  - OpenStreetMap
+  - CoastSat
