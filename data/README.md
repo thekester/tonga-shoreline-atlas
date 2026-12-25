@@ -1,6 +1,6 @@
 # Data notes
 
-See the [data dictionary](../DATA.md) for the site catalogue, the per-site transects and FES2022b-corrected series, and the ʻEua review decisions. The [v1.0 release](https://github.com/thekester/tonga-shoreline-atlas/releases/tag/v1.0) contains the full archive.
+See the [data dictionary](../DATA.md) for the site catalogue, the per-site transects and FES2022b-corrected series, and the geometry decision records. The [v1.1 release](https://github.com/thekester/tonga-shoreline-atlas/releases/tag/v1.1) contains the full archive.
 
 ## `tonga-reviewed-sandy-bands.geojson`
 
