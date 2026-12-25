@@ -1,7 +1,8 @@
 cff-version: 1.2.0
-message: "If you use the reviewed Tonga beach-band inventory, please cite this repository and the commit or version used."
-title: "Tonga Shoreline Atlas"
+message: "If you use this dataset, please cite Tonga Shoreline Atlas and include the version."
+title: "Tonga Shoreline Atlas, tide-corrected shoreline time series"
 type: dataset
+version: "1.0"
 authors:
   - family-names: Avenel
     given-names: "Th\u00e9ophile"

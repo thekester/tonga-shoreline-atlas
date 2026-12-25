@@ -1,35 +1,34 @@
 # Tonga Shoreline Atlas
 
-A reviewed inventory of sandy beach bands across Tonga, prepared as the spatial foundation for future CoastSat shoreline analysis.
+Tonga Shoreline Atlas provides reviewed sandy beach outlines and satellite-derived shoreline time series for **304 beach sectors in Tonga**. CoastSat extracted shoreline positions from Landsat and Sentinel-2 imagery. FES2022b was used to correct the positions for tide. The corrected observations span **6 July 1999 to 23 December 2026** (UTC).
 
-## Current contents
+![Tonga beach sectors and seaward transect bearings grouped by division](figures/tonga-coverage.png)
 
-The reviewed GeoJSON contains **304 accepted beach-band polygons**: 221 manually digitized bands and 83 geometries derived from OpenStreetMap beach features. The review records **14 excluded sites** in the collection metadata. All 94 features in the original OSM screening inventory have a final disposition; candidates not accepted during review were excluded.
+Each dot represents one reviewed sector. The orientation roses show bearings for transects with corrected observations and no unresolved geometry flag. Land boundaries are from OpenStreetMap via Wambacher and geoBoundaries. [Boundary provenance](https://www.geoboundaries.org/api/current/gbOpen/TON/ADM1/)
 
-The repository currently contains beach-band geometries and review metadata. **Tonga CoastSat shoreline extraction, transects, tide correction and shoreline time series have not yet been processed or published.** No erosion or accretion trends are reported here.
+## Download version 1.0
 
-## Files
+The archive contains **5,651 generated transects**, including **5,582 with corrected observations**. Find a sector in the site catalogue and open the directory in its `archive_path`. Each directory contains `transects.geojson`, `series.csv` and `summary.csv`.
 
-- `data/tonga-reviewed-sandy-bands.geojson`: the 304 accepted beach-band polygons, with feature-level provenance and review metadata. Excluded site IDs are listed in the collection metadata.
-- `data/tonga-osm-beach-candidates.geojson`: the original 94-feature OpenStreetMap screening inventory.
-- `data/tonga-review-summary.json`: candidate and review counts.
-- `data/README.md`: coordinate reference system, fields and review details.
-- `LICENSES.md`: license scope and attribution.
+| Resource | Contents |
+|---|---|
+| [Release v1.0](https://github.com/thekester/tonga-shoreline-atlas/releases/tag/v1.0) | Dataset ZIP, reviewed beach outlines, coverage map and checksums |
+| [Beach inventory](data/tonga-reviewed-sandy-bands.geojson) | 304 sandy beach outlines, including 221 manually digitized and 83 derived from OpenStreetMap |
+| [Site catalogue](data/sites.csv) | Site identifiers, dates, counts and paths within the release archive |
+| [Data dictionary](DATA.md) | File structure, CoastSat and FES2022b methods, and quality fields |
 
-The GeoJSON coordinates use WGS 84 longitude and latitude (EPSG:4326).
+## Quality and use
 
-## Review and provenance
+The beach outlines were reviewed on imagery. The shoreline series and trends are provisional satellite estimates. The archive retains **1,802 unresolved automatic geometry flags** and records the four transect geometry approvals for one site on ʻEua. Of those four, one has no corrected observations. Check transect direction, geometry and observation coverage before interpreting individual trends. [ʻEua geometry decisions](data/tonga-eua-transect-qc-decisions.json)
 
-The initial screening inventory was extracted from the Geofabrik Tonga OpenStreetMap extract on 16 December 2026. OSM beach tags were used to locate candidate areas, not as confirmation that a shoreline is sandy. The final accepted bands include manual delineations and selected OSM-derived geometries. The `geometry_source` field identifies the source for each accepted feature.
+## Citation and credits
 
-The mapped bands describe reviewed sandy-beach extents. They are not CoastSat shorelines, transects, or measurements of shoreline change. The Esri imagery used for visual review is not included in this repository.
+Avenel, T. (2026). *Tonga Shoreline Atlas, tide-corrected shoreline time series* (Version 1.0) [Data set]. [GitHub release](https://github.com/thekester/tonga-shoreline-atlas/releases/tag/v1.0)
 
-## Citation
+Shorelines were extracted with CoastSat by Kilian Vos and colleagues. [CoastSat paper](https://doi.org/10.1016/j.envsoft.2019.104528)
 
-If you use the reviewed inventory, cite this repository and identify the version or commit used. The repository's citation metadata is in [`CITATION.cff`](CITATION.cff).
+The FES2022 Tide product was funded by CNES, produced by LEGOS, NOVELTIS and CLS and made freely available by AVISO.
 
-OpenStreetMap data (c) OpenStreetMap contributors. The OSM-derived content is available under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [OpenStreetMap's attribution and license page](https://www.openstreetmap.org/copyright).
+CNES (2024). *FES2022 (Finite Element Solution) Tidal model* (Version 2024) [Data set]. CNES. [DOI 10.24400/527896/A01-2024.004](https://doi.org/10.24400/527896/A01-2024.004)
 
-## Review editor
-
-The reviewed bands can be inspected in the [Tonga sand-band editor](https://coastsat.tavenel.tech/data/tonga/tonga-sand-editor.html).
+The beach inventory contains data © OpenStreetMap contributors under ODbL 1.0. Théophile Avenel’s original contributions to the results, documentation and map are available under CC BY 4.0. [License scope](LICENSES.md) · [OpenStreetMap attribution](https://www.openstreetmap.org/copyright)

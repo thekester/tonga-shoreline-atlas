@@ -1,5 +1,7 @@
 # Data notes
 
+See the [data dictionary](../DATA.md) for the site catalogue, the per-site transects and FES2022b-corrected series, and the ʻEua review decisions. The [v1.0 release](https://github.com/thekester/tonga-shoreline-atlas/releases/tag/v1.0) contains the full archive.
+
 ## `tonga-reviewed-sandy-bands.geojson`
 
 A FeatureCollection of 304 user-reviewed beach-band polygons. It contains 221 manually digitized features and 83 OSM-derived features. Each feature has a `site_id`, `island`, `category`, `review_method`, and `geometry_source` property. The FeatureCollection metadata records the 14 excluded site IDs and counts.

@@ -1,0 +1,25 @@
+{
+  "region": "Tonga",
+  "site_id": "ton-manual-28a7adc6-116c-43fa-ba31-e9cafbaf9a9c",
+  "island": "'Eua",
+  "reviewed_at": "2026-12-25T12:30:00Z",
+  "decision_source": "User instruction after reviewing the five-transect map",
+  "decisions": [
+    {
+      "transect_id": "ton-manual-28a7adc6-116c-43fa-ba31-e9cafbaf9a9c-2",
+      "status": "validated"
+    },
+    {
+      "transect_id": "ton-manual-28a7adc6-116c-43fa-ba31-e9cafbaf9a9c-3",
+      "status": "validated"
+    },
+    {
+      "transect_id": "ton-manual-28a7adc6-116c-43fa-ba31-e9cafbaf9a9c-4",
+      "status": "validated"
+    },
+    {
+      "transect_id": "ton-manual-28a7adc6-116c-43fa-ba31-e9cafbaf9a9c-5",
+      "status": "validated"
+    }
+  ]
+}
